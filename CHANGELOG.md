@@ -4,6 +4,9 @@ All notable changes to `archility` are documented here.
 
 ## Unreleased
 
+### Changed
+- CI: jobs are skipped when a change cannot affect them (rules in `ci.yml`).
+
 - Prepared v0.1.1 for PyPI by replacing the development extra's Git URL with
   the published `dyno-lab` distribution.
 - `archility render` skips a `.drawio` file whose pages hold no shapes and warns
